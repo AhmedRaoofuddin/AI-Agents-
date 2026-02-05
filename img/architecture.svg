@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4a90d9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#357abd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dataGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="commGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <style>
+    .title { font: bold 20px sans-serif; fill: #1f2937; }
+    .subtitle { font: 12px sans-serif; fill: #6b7280; }
+    .box-title { font: bold 13px sans-serif; fill: white; }
+    .box-item { font: 11px sans-serif; fill: #374151; }
+    .arrow { stroke: #9ca3af; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    .connector { stroke: #d1d5db; stroke-width: 1.5; stroke-dasharray: 5,3; fill: none; }
+  </style>
+
+  <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+    <polygon points="0 0, 10 3.5, 0 7" fill="#9ca3af"/>
+  </marker>
+
+  <!-- Background -->
+  <rect width="900" height="500" fill="#fafafa"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" class="title">n8n AI Agents Architecture</text>
+  <text x="450" y="55" text-anchor="middle" class="subtitle">Workflow Automation Framework Overview</text>
+
+  <!-- Central n8n Engine -->
+  <rect x="350" y="200" width="200" height="100" rx="10" fill="url(#headerGrad)" filter="url(#shadow)"/>
+  <text x="450" y="235" text-anchor="middle" class="box-title">n8n Workflow Engine</text>
+  <text x="450" y="255" text-anchor="middle" style="font: 11px sans-serif; fill: rgba(255,255,255,0.9);">290 Production Workflows</text>
+  <text x="450" y="275" text-anchor="middle" style="font: 11px sans-serif; fill: rgba(255,255,255,0.9);">17 Categories</text>
+
+  <!-- AI/LLM Layer (Top) -->
+  <rect x="50" y="80" width="180" height="90" rx="8" fill="url(#aiGrad)" filter="url(#shadow)"/>
+  <text x="140" y="105" text-anchor="middle" class="box-title">AI / LLM Providers</text>
+  <text x="140" y="125" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">OpenAI, Claude, Gemini</text>
+  <text x="140" y="142" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Ollama, Mistral, DeepSeek</text>
+  <text x="140" y="159" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">LangChain Agents</text>
+
+  <!-- Vector DBs (Top Right) -->
+  <rect x="670" y="80" width="180" height="90" rx="8" fill="url(#aiGrad)" filter="url(#shadow)"/>
+  <text x="760" y="105" text-anchor="middle" class="box-title">Vector Databases</text>
+  <text x="760" y="125" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Qdrant, Pinecone</text>
+  <text x="760" y="142" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Supabase pgvector</text>
+  <text x="760" y="159" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">RAG Implementations</text>
+
+  <!-- Data Sources (Left) -->
+  <rect x="50" y="205" width="180" height="90" rx="8" fill="url(#dataGrad)" filter="url(#shadow)"/>
+  <text x="140" y="230" text-anchor="middle" class="box-title">Data Sources</text>
+  <text x="140" y="250" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">PostgreSQL, MongoDB</text>
+  <text x="140" y="267" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Google Sheets, Airtable</text>
+  <text x="140" y="284" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Notion, Redis</text>
+
+  <!-- Business Apps (Right) -->
+  <rect x="670" y="205" width="180" height="90" rx="8" fill="url(#dataGrad)" filter="url(#shadow)"/>
+  <text x="760" y="230" text-anchor="middle" class="box-title">Business Apps</text>
+  <text x="760" y="250" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">HubSpot, Pipedrive</text>
+  <text x="760" y="267" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Jira, Linear</text>
+  <text x="760" y="284" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">WordPress, Webflow</text>
+
+  <!-- Communication (Bottom Left) -->
+  <rect x="50" y="330" width="180" height="90" rx="8" fill="url(#commGrad)" filter="url(#shadow)"/>
+  <text x="140" y="355" text-anchor="middle" class="box-title">Communication</text>
+  <text x="140" y="375" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Telegram, WhatsApp</text>
+  <text x="140" y="392" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Slack, Discord</text>
+  <text x="140" y="409" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Gmail, Outlook</text>
+
+  <!-- External APIs (Bottom Right) -->
+  <rect x="670" y="330" width="180" height="90" rx="8" fill="url(#commGrad)" filter="url(#shadow)"/>
+  <text x="760" y="355" text-anchor="middle" class="box-title">External APIs</text>
+  <text x="760" y="375" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">REST / GraphQL</text>
+  <text x="760" y="392" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Webhooks</text>
+  <text x="760" y="409" text-anchor="middle" style="font: 10px sans-serif; fill: rgba(255,255,255,0.85);">Cloud Services</text>
+
+  <!-- Trigger Types (Bottom Center) -->
+  <rect x="350" y="340" width="200" height="80" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1" filter="url(#shadow)"/>
+  <text x="450" y="365" text-anchor="middle" style="font: bold 12px sans-serif; fill: #374151;">Trigger Types</text>
+  <text x="450" y="385" text-anchor="middle" style="font: 10px sans-serif; fill: #6b7280;">Manual | Schedule | Webhook</text>
+  <text x="450" y="402" text-anchor="middle" style="font: 10px sans-serif; fill: #6b7280;">Chat | Form | Event-driven</text>
+
+  <!-- Connecting Lines -->
+  <!-- AI to Center -->
+  <path d="M 230 125 Q 290 125 350 220" class="arrow"/>
+  <!-- Vector to Center -->
+  <path d="M 670 125 Q 610 125 550 220" class="arrow"/>
+  <!-- Data to Center -->
+  <line x1="230" y1="250" x2="350" y2="250" class="arrow"/>
+  <!-- Business to Center -->
+  <line x1="670" y1="250" x2="550" y2="250" class="arrow"/>
+  <!-- Comm to Center -->
+  <path d="M 230 375 Q 290 375 350 280" class="arrow"/>
+  <!-- APIs to Center -->
+  <path d="M 670 375 Q 610 375 550 280" class="arrow"/>
+  <!-- Triggers to Center -->
+  <line x1="450" y1="340" x2="450" y2="300" class="arrow"/>
+
+  <!-- Legend -->
+  <rect x="50" y="455" width="15" height="15" rx="3" fill="url(#aiGrad)"/>
+  <text x="70" y="467" style="font: 11px sans-serif; fill: #374151;">AI/ML Services</text>
+
+  <rect x="180" y="455" width="15" height="15" rx="3" fill="url(#dataGrad)"/>
+  <text x="200" y="467" style="font: 11px sans-serif; fill: #374151;">Data Storage</text>
+
+  <rect x="310" y="455" width="15" height="15" rx="3" fill="url(#commGrad)"/>
+  <text x="330" y="467" style="font: 11px sans-serif; fill: #374151;">Communication</text>
+
+  <rect x="460" y="455" width="15" height="15" rx="3" fill="url(#headerGrad)"/>
+  <text x="480" y="467" style="font: 11px sans-serif; fill: #374151;">Core Engine</text>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <defs>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a78bfa"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="barOther" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8"/>
+      <stop offset="100%" style="stop-color:#64748b"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font: 500 14px system-ui, -apple-system, sans-serif; fill: #1e293b; }
+    .label { font: 400 11px system-ui, -apple-system, sans-serif; fill: #475569; }
+    .pct { font: 500 10px system-ui, -apple-system, sans-serif; fill: #64748b; }
+    .axis { stroke: #e2e8f0; stroke-width: 1; }
+  </style>
+
+  <!-- Background -->
+  <rect width="600" height="320" class="bg" rx="4"/>
+
+  <!-- Title -->
+  <text x="30" y="32" class="title">Workflow Distribution</text>
+
+  <!-- Axis line -->
+  <line x1="140" y1="55" x2="140" y2="290" class="axis"/>
+
+  <!-- OpenAI / LLMs - 28% -->
+  <text x="135" y="76" text-anchor="end" class="label">AI / LLMs</text>
+  <rect x="140" y="64" width="280" height="20" fill="url(#bar1)" rx="3"/>
+  <text x="428" y="78" class="pct">28%</text>
+
+  <!-- AI Research / RAG - 13% -->
+  <text x="135" y="106" text-anchor="end" class="label">Research / RAG</text>
+  <rect x="140" y="94" width="130" height="20" fill="url(#bar1)" rx="3"/>
+  <text x="278" y="108" class="pct">13%</text>
+
+  <!-- Other Integrations - 10% -->
+  <text x="135" y="136" text-anchor="end" class="label">Integrations</text>
+  <rect x="140" y="124" width="100" height="20" fill="url(#bar2)" rx="3"/>
+  <text x="248" y="138" class="pct">10%</text>
+
+  <!-- Gmail / Email - 7% -->
+  <text x="135" y="166" text-anchor="end" class="label">Email</text>
+  <rect x="140" y="154" width="70" height="20" fill="url(#bar2)" rx="3"/>
+  <text x="218" y="168" class="pct">7%</text>
+
+  <!-- Telegram - 7% -->
+  <text x="135" y="196" text-anchor="end" class="label">Telegram</text>
+  <rect x="140" y="184" width="70" height="20" fill="url(#bar2)" rx="3"/>
+  <text x="218" y="198" class="pct">7%</text>
+
+  <!-- PDF / Documents - 6% -->
+  <text x="135" y="226" text-anchor="end" class="label">Documents</text>
+  <rect x="140" y="214" width="60" height="20" fill="url(#bar3)" rx="3"/>
+  <text x="208" y="228" class="pct">6%</text>
+
+  <!-- Google Drive / Sheets - 6% -->
+  <text x="135" y="256" text-anchor="end" class="label">Sheets / Drive</text>
+  <rect x="140" y="244" width="60" height="20" fill="url(#bar3)" rx="3"/>
+  <text x="208" y="258" class="pct">6%</text>
+
+  <!-- Other - 18% -->
+  <text x="135" y="286" text-anchor="end" class="label">Other</text>
+  <rect x="140" y="274" width="180" height="20" fill="url(#barOther)" rx="3"/>
+  <text x="328" y="288" class="pct">18%</text>
+
+</svg>

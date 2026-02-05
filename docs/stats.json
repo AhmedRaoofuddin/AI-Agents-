@@ -1,0 +1,4666 @@
+{
+  "generated": "2026-02-05T21:32:29.764926",
+  "total_workflows": 290,
+  "total_categories": 17,
+  "category_counts": {
+    "OpenAI_and_LLMs": 82,
+    "AI_Research_RAG_and_Data_Analysis": 39,
+    "Other_Integrations_and_Use_Cases": 30,
+    "Gmail_and_Email_Automation": 21,
+    "Telegram": 20,
+    "PDF_and_Document_Processing": 18,
+    "Google_Drive_and_Google_Sheets": 17,
+    "Slack": 11,
+    "Instagram_Twitter_Social_Media": 10,
+    "Notion": 10,
+    "WordPress": 6,
+    "Airtable": 5,
+    "Database_and_Storage": 5,
+    "WhatsApp": 5,
+    "Forms_and_Surveys": 4,
+    "HR_and_Recruitment": 4,
+    "Discord": 3
+  },
+  "trigger_counts": {
+    "Manual": 97,
+    "Chat": 54,
+    "Webhook": 51,
+    "Sub-workflow": 43,
+    "Schedule": 42,
+    "Telegram": 19,
+    "Form": 17,
+    "Gmail": 15,
+    "Google Drive": 8,
+    "Manual Chat": 6,
+    "Local File": 4,
+    "Airtable": 3,
+    "Google Sheets": 3,
+    "Notion": 3,
+    "Typeform": 3,
+    "WhatsApp": 3,
+    "Cron": 2,
+    "Lemlist": 2,
+    "Outlook": 2,
+    "RSS": 2,
+    "Twilio": 2,
+    "Error": 1,
+    "Interval": 1,
+    "Linear": 1,
+    "Pipedrive": 1,
+    "Strava": 1
+  },
+  "integration_counts": {
+    "OpenAI": 206,
+    "LangChain": 193,
+    "HTTP": 156,
+    "Code": 85,
+    "Webhook": 55,
+    "Google Drive": 39,
+    "Gmail": 36,
+    "Google Sheets": 35,
+    "Telegram": 31,
+    "Airtable": 26,
+    "Slack": 20,
+    "Notion": 11,
+    "Google Calendar": 10,
+    "WordPress": 8,
+    "Supabase": 7,
+    "WhatsApp": 7,
+    "Google Docs": 6,
+    "PostgreSQL": 6,
+    "Twitter": 6,
+    "Discord": 4,
+    "Jira": 3,
+    "Linear": 3,
+    "LinkedIn": 3,
+    "MongoDB": 2,
+    "MySQL": 2,
+    "Pipedrive": 2,
+    "Redis": 2,
+    "HubSpot": 1
+  },
+  "top_node_types": {
+    "n8n-nodes-base.stickyNote": 1637,
+    "n8n-nodes-base.set": 473,
+    "n8n-nodes-base.httpRequest": 390,
+    "@n8n/n8n-nodes-langchain.lmChatOpenAi": 198,
+    "n8n-nodes-base.code": 148,
+    "n8n-nodes-base.if": 144,
+    "@n8n/n8n-nodes-langchain.agent": 114,
+    "@n8n/n8n-nodes-langchain.openAi": 101,
+    "n8n-nodes-base.merge": 98,
+    "n8n-nodes-base.manualTrigger": 97,
+    "n8n-nodes-base.splitOut": 87,
+    "n8n-nodes-base.telegram": 82,
+    "n8n-nodes-base.googleSheets": 81,
+    "n8n-nodes-base.airtable": 77,
+    "@n8n/n8n-nodes-langchain.chainLlm": 72,
+    "n8n-nodes-base.switch": 64,
+    "@n8n/n8n-nodes-langchain.memoryBufferWindow": 61,
+    "n8n-nodes-base.respondToWebhook": 58,
+    "n8n-nodes-base.noOp": 56,
+    "@n8n/n8n-nodes-langchain.chatTrigger": 54,
+    "n8n-nodes-base.webhook": 54,
+    "n8n-nodes-base.googleDrive": 51,
+    "@n8n/n8n-nodes-langchain.outputParserStructured": 49,
+    "@n8n/n8n-nodes-langchain.embeddingsOpenAi": 48,
+    "n8n-nodes-base.aggregate": 48,
+    "n8n-nodes-base.splitInBatches": 48,
+    "n8n-nodes-base.gmail": 47,
+    "@n8n/n8n-nodes-langchain.toolWorkflow": 45,
+    "n8n-nodes-base.html": 45,
+    "n8n-nodes-base.scheduleTrigger": 44,
+    "n8n-nodes-base.executeWorkflowTrigger": 43,
+    "n8n-nodes-base.filter": 42,
+    "n8n-nodes-base.extractFromFile": 37,
+    "@n8n/n8n-nodes-langchain.documentDefaultDataLoader": 35,
+    "n8n-nodes-base.wait": 34,
+    "@n8n/n8n-nodes-langchain.lmChatGoogleGemini": 33,
+    "@n8n/n8n-nodes-langchain.toolHttpRequest": 33,
+    "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter": 27,
+    "@n8n/n8n-nodes-langchain.vectorStoreQdrant": 27,
+    "n8n-nodes-base.openAi": 27,
+    "@n8n/n8n-nodes-langchain.informationExtractor": 26,
+    "n8n-nodes-base.slack": 26,
+    "n8n-nodes-base.markdown": 22,
+    "n8n-nodes-base.limit": 21,
+    "n8n-nodes-base.executeWorkflow": 20,
+    "n8n-nodes-base.formTrigger": 20,
+    "n8n-nodes-base.microsoftOutlook": 20,
+    "n8n-nodes-base.telegramTrigger": 19,
+    "n8n-nodes-base.editImage": 18,
+    "n8n-nodes-base.gmailTrigger": 17
+  },
+  "workflows": [
+    {
+      "name": "[1/3 - anomaly detection] [1/2 - KNN classification] Batch upload dataset to Qdrant (crops dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Vector Database as a Big Data Analysis Tool for AI Agents [1_3 anomaly][1_2 KNN].json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 25,
+      "notes": "Complex"
+    },
+    {
+      "name": "[2/2] KNN classifier (lands dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Vector Database as a Big Data Analysis Tool for AI Agents [2_2 KNN] (1).json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 18,
+      "notes": "-"
+    },
+    {
+      "name": "[2/2] KNN classifier (lands dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Vector Database as a Big Data Analysis Tool for AI Agents [2_2 KNN].json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 18,
+      "notes": "-"
+    },
+    {
+      "name": "[2/3] Set up medoids (2 types) for anomaly detection (crops dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Vector Database as a Big Data Analysis Tool for AI Agents [2_3 - anomaly].json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 48,
+      "notes": "Complex"
+    },
+    {
+      "name": "[3/3] Anomaly detection tool (crops dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Automated Hugging Face Paper Summary Fetching & Categorization Workflow.json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 17,
+      "notes": "-"
+    },
+    {
+      "name": "[3/3] Anomaly detection tool (crops dataset)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Vector Database as a Big Data Analysis Tool for AI Agents [3_3 - anomaly].json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 17,
+      "notes": "-"
+    },
+    {
+      "name": "Autonomous AI crawler",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Autonomous AI crawler.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Supabase"
+      ],
+      "node_count": 38,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Build a Financial Documents Assistant using Qdrant and Mistral.ai",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Build a Financial Documents Assistant using Qdrant and Mistral.ai.json",
+      "triggers": [
+        "Chat",
+        "Local File",
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 29,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Build a Tax Code Assistant with Qdrant, Mistral.ai and OpenAI.json",
+      "triggers": [
+        "Chat",
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 38,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Building RAG Chatbot for Movie Recommendations with Qdrant and Open AI.json",
+      "triggers": [
+        "Chat",
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 27,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Chat with GitHub OpenAPI Specification using RAG (Pinecone and OpenAI)",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Chat with GitHub API Documentation_ RAG-Powered Chatbot with Pinecone & OpenAI.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "chrome extension backend with AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Analyze tradingview.com charts with Chrome extension, N8N and OpenAI.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Customer Insights with Qdrant, Python and Information Extractor",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Customer Insights with Qdrant, Python and Information Extractor.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 37,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Deduplicate Scraping AI Grants for Eligibility using AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Deduplicate Scraping AI Grants for Eligibility using AI.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Enrich Property Inventory Survey with Image Recognition and AI Agent",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Enrich Property Inventory Survey with Image Recognition and AI Agent.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 29,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Extract insights & analyse YouTube comments via AI Agent chat",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Extract insights & analyse YouTube comments via AI Agent chat.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 29,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Generate SEO Seed Keywords Using AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Generate SEO Seed Keywords Using AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Google analytics template",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Send Google analytics data to A.I. to analyze then save results in Baserow.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 22,
+      "notes": "Complex"
+    },
+    {
+      "name": "Google Analytics: Weekly Report",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Create a Google Analytics Data Report with AI and sent it to E-Mail and Telegram.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Hacker News to Video Template - AlexK1919",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Hacker News to Video Content.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "LinkedIn",
+        "OpenAI",
+        "Twitter"
+      ],
+      "node_count": 48,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "HN Who is Hiring Scrape",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Hacker News Job Listing Scraper and Parser.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Host Your Own AI Deep Research Agent with n8n, Apify and OpenAI o3",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Host Your Own AI Deep Research Agent with n8n, Apify and OpenAI o3.json",
+      "triggers": [],
+      "integrations": [],
+      "node_count": 0,
+      "notes": "Parse error"
+    },
+    {
+      "name": "Intelligent Web Query and Semantic Re-Ranking Flow",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Intelligent Web Query and Semantic Re-Ranking Flow using Brave and Google Gemini.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Learn Anything from HN - Get Top Resource Recommendations from Hacker News",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Learn Anything from HN - Get Top Resource Recommendations from Hacker News.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Make OpenAI Citation for File Retrieval RAG",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Make OpenAI Citation for File Retrieval RAG.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "News Extraction",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Scrape and summarize posts of a news site without RSS feed using AI and save them to a NocoDB.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 36,
+      "notes": "Complex"
+    },
+    {
+      "name": "Open Deep Research - AI-Powered Autonomous Research Workflow",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Open Deep Research - AI-Powered Autonomous Research Workflow.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Query Perplexity AI from your n8n workflows",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Query Perplexity AI from your n8n workflows.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 6,
+      "notes": "-"
+    },
+    {
+      "name": "Recipe Recommendations with Qdrant and Mistral",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Recipe Recommendations with Qdrant and Mistral.json",
+      "triggers": [
+        "Chat",
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 33,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Reconcile Rent Payments with Local Excel Spreadsheet and OpenAI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Reconcile Rent Payments with Local Excel Spreadsheet and OpenAI.json",
+      "triggers": [
+        "Local File"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Scrape and summarize webpages with AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Scrape and summarize webpages with AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Scrape Trustpilot Reviews with DeepSeek, Analyze Sentiment with OpenAI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Scrape Trustpilot Reviews with DeepSeek, Analyze Sentiment with OpenAI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Selenium Ultimate Scraper Workflow",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Ultimate Scraper Workflow for n8n.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 63,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "SERPBear analytics template",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Summarize SERPBear data with AI (via Openrouter) and save it to Baserow.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 10,
+      "notes": "-"
+    },
+    {
+      "name": "Spot Workplace Discrimination Patterns with AI",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Spot Workplace Discrimination Patterns with AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 38,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Survey Insights with Qdrant, Python and Information Extractor",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Survey Insights with Qdrant, Python and Information Extractor.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 42,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Umami analytics template",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Summarize Umami data with AI (via Openrouter) and save it to Baserow.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 17,
+      "notes": "-"
+    },
+    {
+      "name": "Visual Regression Testing with Apify and AI Vision Model",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "Visual Regression Testing with Apify and AI Vision Model.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Google Drive",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "Linear"
+      ],
+      "node_count": 34,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "🔍 Perplexity Research to HTML_ AI-Powered Content Creation",
+      "category": "AI_Research_RAG_and_Data_Analysis",
+      "file": "🔍 Perplexity Research to HTML_ AI-Powered Content Creation.json",
+      "triggers": [],
+      "integrations": [],
+      "node_count": 0,
+      "notes": "Parse error"
+    },
+    {
+      "name": "AI Agent for project management and meetings with Airtable and Fireflies",
+      "category": "Airtable",
+      "file": "AI Agent for project management and meetings with Airtable and Fireflies.json",
+      "triggers": [
+        "Sub-workflow",
+        "Webhook"
+      ],
+      "integrations": [
+        "Airtable",
+        "Gmail",
+        "Google Calendar",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Agent to chat with Airtable and analyze data",
+      "category": "Airtable",
+      "file": "AI Agent to chat with Airtable and analyze data.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 41,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Get Airtable data in Obsidian Notes",
+      "category": "Airtable",
+      "file": "Get Airtable data via AI and Obsidian Notes.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Handling Job Application Submissions with AI and n8n Forms",
+      "category": "Airtable",
+      "file": "Handling Job Application Submissions with AI and n8n Forms.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "OpenAI Assistant for Hubspot Chat",
+      "category": "Airtable",
+      "file": "vAssistant for Hubspot Chat using OpenAi and Airtable.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "HTTP",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 34,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Chat with Postgresql Database",
+      "category": "Database_and_Storage",
+      "file": "Chat with Postgresql Database.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "PostgreSQL"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Generate SQL queries from schema only - AI-powered",
+      "category": "Database_and_Storage",
+      "file": "Generate SQL queries from schema only - AI-powered.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "MySQL",
+        "OpenAI"
+      ],
+      "node_count": 29,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "MongoDB Agent",
+      "category": "Database_and_Storage",
+      "file": "MongoDB AI Agent - Intelligent Movie Recommendations.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "MongoDB",
+        "OpenAI"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "SQL agent with memory",
+      "category": "Database_and_Storage",
+      "file": "Talk to your SQLite database with a LangChain AI Agent.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Supabase Insertion & Upsertion & Retrieval",
+      "category": "Database_and_Storage",
+      "file": "Supabase Insertion & Upsertion & Retrieval.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI",
+        "Supabase"
+      ],
+      "node_count": 21,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Discord AI bot",
+      "category": "Discord",
+      "file": "Discord AI-powered bot.json",
+      "triggers": [
+        "Manual",
+        "Webhook"
+      ],
+      "integrations": [
+        "Discord",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 9,
+      "notes": "-"
+    },
+    {
+      "name": "Send daily translated Calvin and Hobbes Comics to Discord",
+      "category": "Discord",
+      "file": "Send daily translated Calvin and Hobbes Comics to Discord.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Discord",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "YouTube Videos with AI Summaries on Discord",
+      "category": "Discord",
+      "file": "Share YouTube Videos with AI Summaries on Discord.json",
+      "triggers": [
+        "RSS"
+      ],
+      "integrations": [
+        "Discord",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Conversational Interviews with AI Agents and n8n Forms",
+      "category": "Forms_and_Surveys",
+      "file": "Conversational Interviews with AI Agents and n8n Forms.json",
+      "triggers": [
+        "Form",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "LangChain",
+        "Redis",
+        "Webhook"
+      ],
+      "node_count": 40,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Email Subscription Service with n8n Forms, Airtable and AI",
+      "category": "Forms_and_Surveys",
+      "file": "Email Subscription Service with n8n Forms, Airtable and AI.json",
+      "triggers": [
+        "Form",
+        "Schedule",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 32,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Email Subscription Service with n8n Forms, Airtable and AI (1)",
+      "category": "Forms_and_Surveys",
+      "file": "Email Subscription Service with n8n Forms, Airtable and AI (1).json",
+      "triggers": [
+        "Form",
+        "Schedule",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 32,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Qualifying Appointment Requests with AI & n8n Forms",
+      "category": "Forms_and_Surveys",
+      "file": "Qualifying Appointment Requests with AI & n8n Forms.json",
+      "triggers": [
+        "Form",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Calendar",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 25,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI Email processing autoresponder with approval (Yes/No)",
+      "category": "Gmail_and_Email_Automation",
+      "file": "AI-powered email processing autoresponder and response approval (Yes_No).json",
+      "triggers": [],
+      "integrations": [
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Analyze & Sort Suspicious Email Contents with ChatGPT",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Analyze & Sort Suspicious Email Contents with ChatGPT.json",
+      "triggers": [
+        "Gmail",
+        "Outlook"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "Jira",
+        "OpenAI"
+      ],
+      "node_count": 25,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Analyze Suspicious Email Contents with ChatGPT Vision",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Analyze Suspicious Email Contents with ChatGPT Vision.json",
+      "triggers": [
+        "Gmail",
+        "Outlook"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "Jira",
+        "OpenAI"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Auto Categorise Outlook Emails with AI",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Auto Categorise Outlook Emails with AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 36,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Auto-label incoming Gmail messages with AI nodes",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Auto-label incoming Gmail messages with AI nodes.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Basic Automatic Gmail Email Labelling with OpenAI and Gmail API",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Basic Automatic Gmail Email Labelling with OpenAI and Gmail API.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Classify lemlist replies using OpenAI and automate reply handling",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Classify lemlist replies using OpenAI and automate reply handling.json",
+      "triggers": [
+        "Lemlist"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Compose reply draft in Gmail with OpenAI Assistant",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Compose reply draft in Gmail with OpenAI Assistant.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Contact Form Text Classifier for eCommerce",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Modular & Customizable AI-Powered Email Routing_ Text Classifier for eCommerce.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "create e-mail responses with fastmail and OpenAI",
+      "category": "Gmail_and_Email_Automation",
+      "file": "create e-mail responses with fastmail and OpenAI.json",
+      "triggers": [],
+      "integrations": [
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Effortless Email Management with AI",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Effortless Email Management with AI-Powered Summarization & Review.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 31,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Email Summary Agent",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Email Summary Agent.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Gmail",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Extract spend details (template)",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Extract spending history from gmail to google sheet.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Sheets",
+        "LangChain"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Gmail AI auto-responder: create draft replies to incoming emails",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Gmail AI Auto-Responder_ Create Draft Replies to incoming emails.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Microsoft Outlook AI Email Assistant",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Microsoft Outlook AI Email Assistant with contact support from Monday and Airtable.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 28,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Send a ChatGPT email reply and save responses to Google Sheets",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Send a ChatGPT email reply and save responses to Google Sheets.json",
+      "triggers": [
+        "Gmail",
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "Google Sheets",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 49,
+      "notes": "Complex"
+    },
+    {
+      "name": "Send specific PDF attachments from Gmail to Google Drive using OpenAI",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Send specific PDF attachments from Gmail to Google Drive using OpenAI.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "Google Drive",
+        "OpenAI"
+      ],
+      "node_count": 18,
+      "notes": "-"
+    },
+    {
+      "name": "Summarize emails with A.I. then send to messenger",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Summarize your emails with A.I. (via Openrouter) and send to Line messenger (1).json",
+      "triggers": [],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 7,
+      "notes": "-"
+    },
+    {
+      "name": "Summarize emails with A.I. then send to messenger",
+      "category": "Gmail_and_Email_Automation",
+      "file": "Summarize your emails with A.I. (via Openrouter) and send to Line messenger.json",
+      "triggers": [],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 7,
+      "notes": "-"
+    },
+    {
+      "name": "Very simple Human in the loop system email with AI e IMAP",
+      "category": "Gmail_and_Email_Automation",
+      "file": "A Very Simple _Human in the Loop_ Email Response System Using AI and IMAP.json",
+      "triggers": [],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "📈 Receive Daily Market News from FT.com to your Microsoft outlook inbox",
+      "category": "Gmail_and_Email_Automation",
+      "file": "📈 Receive Daily Market News from FT.com to your Microsoft outlook inbox.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI agent: expense tracker in Google Sheets and n8n chat",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Simple Expense Tracker with n8n Chat, AI Agent and Google Sheets.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI CV Screening Workflow",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Screen Applicants With AI, notify HR and save them in a Google Sheet.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Sheets",
+        "LangChain"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Logo Sheet Extractor to Airtable",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Extract Information from a Logo Sheet using forms, AI, Google Sheet and Airtable.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 44,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Blog Automation TEMPLATE",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Author and Publish Blog Posts From Google Sheets.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 35,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Build an OpenAI Assistant with Google Drive Integration",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Build an OpenAI Assistant with Google Drive Integration.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Chat with Google Sheet",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Chat with a Google Sheet using AI.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Fine-tuning with OpenAI models",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Automated End-to-End Fine-Tuning of OpenAI Models with Google Drive Integration.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Flux Dev Image Generation Fal.ai",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Flux Dev Image Generation (Fal.ai) to Google Drive.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP"
+      ],
+      "node_count": 12,
+      "notes": "-"
+    },
+    {
+      "name": "Google Doc Summarizer to Google Sheets",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Summarize the New Documents from Google Drive and Save Summary in Google Sheet.json",
+      "triggers": [
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Docs",
+        "Google Drive",
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Qualify new leads in Google Sheets via OpenAI's GPT-4",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Qualify new leads in Google Sheets via OpenAI_s GPT-4.json",
+      "triggers": [
+        "Google Sheets"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "-"
+    },
+    {
+      "name": "RAG Workflow For Company Documents stored in Google Drive",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "RAG Chatbot for Company Documents using Google Drive and Gemini.json",
+      "triggers": [
+        "Chat",
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "RAG:Context-Aware Chunking | Google Drive to Pinecone via OpenRouter & Gemini",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "RAG_Context-Aware Chunking _ Google Drive to Pinecone via OpenRouter & Gemini.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "LangChain"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Remove Advanced Background from Google Drive Images",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Automatic Background Removal for Images in Google Drive.json",
+      "triggers": [
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP"
+      ],
+      "node_count": 16,
+      "notes": "-"
+    },
+    {
+      "name": "Summarize Google Sheets form feedback via OpenAI's GPT-4",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Summarize Google Sheets form feedback via OpenAI_s GPT-4.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "-"
+    },
+    {
+      "name": "Telegram-bot AI Da Nang",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Chat with your event schedule from Google Sheets in Telegram.json",
+      "triggers": [
+        "Chat",
+        "Telegram"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "LangChain",
+        "Telegram"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "template in store",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "Upload to Instagram and Tiktok from Google Drive.json",
+      "triggers": [
+        "Error",
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Vision-Based AI Agent Scraper - with Google Sheets, ScrapingBee, and Gemini",
+      "category": "Google_Drive_and_Google_Sheets",
+      "file": "✨ Vision-Based AI Agent Scraper - with Google Sheets, ScrapingBee, and Gemini.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 29,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "BambooHR AI-Powered Company Policies and Benefits Chatbot",
+      "category": "HR_and_Recruitment",
+      "file": "BambooHR AI-Powered Company Policies and Benefits Chatbot.json",
+      "triggers": [
+        "Chat",
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 50,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "CV Screening with OpenAI",
+      "category": "HR_and_Recruitment",
+      "file": "CV Screening with OpenAI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 11,
+      "notes": "-"
+    },
+    {
+      "name": "HR & IT Helpdesk Chatbot with Audio Transcription",
+      "category": "HR_and_Recruitment",
+      "file": "HR & IT Helpdesk Chatbot with Audio Transcription.json",
+      "triggers": [
+        "Manual",
+        "Telegram"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 27,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "HR Job Posting and Evaluation with AI",
+      "category": "HR_and_Recruitment",
+      "file": "HR Job Posting and Evaluation with AI.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Airtable",
+        "Google Calendar",
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 36,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Create dynamic Twitter profile banner",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Create dynamic Twitter profile banner.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 12,
+      "notes": "-"
+    },
+    {
+      "name": "Generate Instagram Content from Top Trends with AI Image Generation",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Generate Instagram Content from Top Trends with AI Image Generation.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "OpenAI",
+        "PostgreSQL",
+        "Telegram"
+      ],
+      "node_count": 44,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "InstaTest",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "AI agent for Instagram DM_inbox. Manychat + Open AI integration.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "OpenAI-powered tweet generator",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "OpenAI-powered tweet generator.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP"
+      ],
+      "node_count": 5,
+      "notes": "-"
+    },
+    {
+      "name": "Post New YouTube Videos to X",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Post New YouTube Videos to X.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Twitter"
+      ],
+      "node_count": 6,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Reddit AI digest",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Reddit AI digest.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "OpenAI"
+      ],
+      "node_count": 15,
+      "notes": "-"
+    },
+    {
+      "name": "Social Media Analysis and Automated Email Generation",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Social Media Analysis and Automated Email Generation.json",
+      "triggers": [
+        "Google Sheets"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Speed Up Social Media Banners With BannerBear.com",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Speed Up Social Media Banners With BannerBear.com.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Discord",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Twitter Virtual AI Influencer",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Twitter Virtual AI Influencer.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Twitter"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Update Twitter banner using HTTP request",
+      "category": "Instagram_Twitter_Social_Media",
+      "file": "Update Twitter banner using HTTP request.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 4,
+      "notes": "-"
+    },
+    {
+      "name": "Add positive feedback messages to a table in Notion",
+      "category": "Notion",
+      "file": "Add positive feedback messages to a table in Notion.json",
+      "triggers": [
+        "Typeform"
+      ],
+      "integrations": [
+        "Notion",
+        "Slack"
+      ],
+      "node_count": 6,
+      "notes": "-"
+    },
+    {
+      "name": "Automate Competitor Research with Exa.ai, Notion and AI Agents",
+      "category": "Notion",
+      "file": "Automate Competitor Research with Exa.ai, Notion and AI Agents.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 39,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Automate LinkedIn Posts with AI",
+      "category": "Notion",
+      "file": "Automate LinkedIn Outreach with Notion and OpenAI.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "HTTP",
+        "LinkedIn",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Hugging Face to Notion",
+      "category": "Notion",
+      "file": "Analyse papers from Hugging Face with AI and store them in Notion.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "HTTP",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "mails2notion V2",
+      "category": "Notion",
+      "file": "Turn Emails into AI-Enhanced Tasks in Notion (Multi-User Support) with Gmail, Airtable and Softr.json",
+      "triggers": [
+        "Gmail",
+        "Manual"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 38,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Notion AI Assistant Generator",
+      "category": "Notion",
+      "file": "Notion AI Assistant Generator.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "Notion"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Notion knowledge base AI assistant",
+      "category": "Notion",
+      "file": "Notion knowledge base AI assistant.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Prod: Notion to Vector Store - Dimension 768",
+      "category": "Notion",
+      "file": "Notion to Pinecone Vector Store Integration.json",
+      "triggers": [
+        "Notion"
+      ],
+      "integrations": [
+        "LangChain",
+        "Notion"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "RAG on living data",
+      "category": "Notion",
+      "file": "Upsert huge documents in a vector store with Supabase and Notion.json",
+      "triggers": [
+        "Chat",
+        "Notion",
+        "Schedule"
+      ],
+      "integrations": [
+        "LangChain",
+        "Notion",
+        "OpenAI",
+        "Supabase"
+      ],
+      "node_count": 34,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Store Notion's Pages as Vector Documents into Supabase with OpenAI",
+      "category": "Notion",
+      "file": "Store Notion_s Pages as Vector Documents into Supabase with OpenAI.json",
+      "triggers": [
+        "Notion"
+      ],
+      "integrations": [
+        "LangChain",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "[AI/LangChain] Output Parser 4",
+      "category": "OpenAI_and_LLMs",
+      "file": "Force AI to use a specific output format.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Actioning Your Meeting Next Steps using Transcripts and AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Actioning Your Meeting Next Steps using Transcripts and AI.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Google Calendar",
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 28,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Advanced AI Demo (Presented at AI Developers #14 meetup)",
+      "category": "OpenAI_and_LLMs",
+      "file": "Advanced AI Demo (Presented at AI Developers #14 meetup).json",
+      "triggers": [
+        "Chat",
+        "Gmail",
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 39,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Agent with custom HTTP Request",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI agent that can scrape webpages.json",
+      "triggers": [
+        "Manual Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Agent : Google calendar assistant using OpenAI",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent _ Google calendar assistant using OpenAI.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Google Calendar",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI agent chat",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI agent chat.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Agent for realtime insights on meetings",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent for realtime insights on meetings.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "PostgreSQL",
+        "Supabase",
+        "Webhook"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Agent To Chat With Files In Supabase Storage",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent To Chat With Files In Supabase Storage.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Supabase"
+      ],
+      "node_count": 33,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "AI Agent to chat with Supabase_PostgreSQL DB",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent to chat with Supabase_PostgreSQL DB.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "PostgreSQL"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Agent to chat with you Search Console Data, using OpenAI and Postgres",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent to chat with you Search Console Data, using OpenAI and Postgres.json",
+      "triggers": [
+        "Sub-workflow",
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 30,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI Agent with Ollama for current weather and wiki",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Agent with Ollama for current weather and wiki.json",
+      "triggers": [
+        "Manual Chat"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI chat with any data source (using the n8n workflow tool)",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI chat with any data source (using the n8n workflow tool).json",
+      "triggers": [
+        "Manual Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI chatbot that can search the web",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI chatbot that can search the web.json",
+      "triggers": [
+        "Manual Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Customer feedback sentiment analysis",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Customer feedback sentiment analysis.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "-"
+    },
+    {
+      "name": "AI Data Extraction with Dynamic Prompts and Airtable",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Data Extraction with Dynamic Prompts and Airtable.json",
+      "triggers": [
+        "Manual",
+        "Webhook"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 51,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI Data Extraction with Dynamic Prompts and Baserow",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Data Extraction with Dynamic Prompts and Baserow.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 45,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI Fitness Coach Strava Data Analysis and Personalized Training Insights",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Fitness Coach Strava Data Analysis and Personalized Training Insights.json",
+      "triggers": [
+        "Strava"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "LangChain",
+        "WhatsApp"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Powered Web Scraping with Jina, Google Sheets and OpenAI _ the EASY way",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Powered Web Scraping with Jina, Google Sheets and OpenAI _ the EASY way.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Social Media Caption Creator",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Social Media Caption Creator creates social media post captions in Airtable.json",
+      "triggers": [
+        "Airtable"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI Voice Chat using Webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Voice Chat using Webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI web researcher for sales",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI web researcher for sales.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 22,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI-Driven Lead Management and Inquiry Automation with ERPNext & n8n",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Driven Lead Management and Inquiry Automation with ERPNext & n8n.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "Google Docs",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 27,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI-Generated Summary Block for WordPress Posts - with OpenAI, WordPress, Google Sheets & Slack",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Generated Summary Block for WordPress Posts.json",
+      "triggers": [
+        "Manual",
+        "Schedule",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "HTTP",
+        "OpenAI",
+        "Slack",
+        "Webhook",
+        "WordPress"
+      ],
+      "node_count": 32,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI-Powered Candidate Shortlisting Automation for ERPNext",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Powered Candidate Shortlisting Automation for ERPNext.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "Webhook",
+        "WhatsApp"
+      ],
+      "node_count": 39,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "AI-powered WooCommerce Support-Agent",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-powered WooCommerce Support-Agent.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow",
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 40,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Ask a human",
+      "category": "OpenAI_and_LLMs",
+      "file": "Ask a human for help when the AI doesn_t know the answer.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Automate Customer Support Issue Resolution using AI Text Classifier",
+      "category": "OpenAI_and_LLMs",
+      "file": "Automate Customer Support Issue Resolution using AI Text Classifier.json",
+      "triggers": [
+        "Schedule",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Jira",
+        "LangChain",
+        "Notion",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 36,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Automate Image Validation Tasks using AI Vision",
+      "category": "OpenAI_and_LLMs",
+      "file": "Automate Image Validation Tasks using AI Vision.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Automate Your RFP Process with OpenAI Assistants",
+      "category": "OpenAI_and_LLMs",
+      "file": "Automate Your RFP Process with OpenAI Assistants.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Docs",
+        "LangChain",
+        "OpenAI",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Calendar_scheduling",
+      "category": "OpenAI_and_LLMs",
+      "file": "Suggest meeting slots using AI.json",
+      "triggers": [
+        "Gmail",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Calendar",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 21,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Chat with local LLMs using n8n and Ollama",
+      "category": "OpenAI_and_LLMs",
+      "file": "Chat with local LLMs using n8n and Ollama.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Chat with OpenAI Assistant (by adding a memory)",
+      "category": "OpenAI_and_LLMs",
+      "file": "Chat with OpenAI Assistant (by adding a memory).json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Complete Youtube",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Youtube Trend Finder Based On Niche.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Content to 9:16 Aspect Image Generator v1",
+      "category": "OpenAI_and_LLMs",
+      "file": "Generate 9_16 Images from Content and Brand Guidelines.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 39,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Create a Branded AI-Powered Website Chatbot",
+      "category": "OpenAI_and_LLMs",
+      "file": "Create a Branded AI-Powered Website Chatbot.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Daily meetings summarization with Gemini AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Daily meetings summarization with Gemini AI.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Google Calendar",
+        "LangChain",
+        "Slack"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Daily Podcast Summary",
+      "category": "OpenAI_and_LLMs",
+      "file": "Daily Podcast Summary.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 21,
+      "notes": "Complex"
+    },
+    {
+      "name": "Detect hallucinations using specialised Ollama model bespoke-minicheck",
+      "category": "OpenAI_and_LLMs",
+      "file": "Detect hallucinations using specialised Ollama model bespoke-minicheck.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Docsify example",
+      "category": "OpenAI_and_LLMs",
+      "file": "📚 Auto-generate documentation for n8n workflows with GPT and Docsify.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 60,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Dynamically generate HTML page from user request using OpenAI Structured Output",
+      "category": "OpenAI_and_LLMs",
+      "file": "Dynamically generate a webpage from user request using OpenAI Structured Output (1).json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Dynamically generate HTML page from user request using OpenAI Structured Output",
+      "category": "OpenAI_and_LLMs",
+      "file": "Dynamically generate a webpage from user request using OpenAI Structured Output.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Easy Image Captioning with Gemini 1.5 Pro",
+      "category": "OpenAI_and_LLMs",
+      "file": "Easy Image Captioning with Gemini 1.5 Pro.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Email AI Auto-responder. Summerize and send email",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Powered Email Automation for Business_ Summarize & Respond with RAG.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Enrich FAQ sections on your website pages at scale with AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Enrich FAQ sections on your website pages at scale with AI.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Google Drive",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WordPress"
+      ],
+      "node_count": 36,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Extract personal data with a self-hosted LLM Mistral NeMo",
+      "category": "OpenAI_and_LLMs",
+      "file": "Extract personal data with self-hosted LLM Mistral NeMo.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Flux AI Image Generator",
+      "category": "OpenAI_and_LLMs",
+      "file": "Flux AI Image Generator.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 19,
+      "notes": "-"
+    },
+    {
+      "name": "FLUX-fill standalone",
+      "category": "OpenAI_and_LLMs",
+      "file": "🎨 Interactive Image Editor with FLUX.1 Fill Tool for Inpainting.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 18,
+      "notes": "-"
+    },
+    {
+      "name": "Generate audio from text using OpenAI - text-to-speech Workflow",
+      "category": "OpenAI_and_LLMs",
+      "file": "Generate audio from text using OpenAI and Webhook _ Text to Speech Workflow.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Generate Text-to-Speech Using Elevenlabs via API",
+      "category": "OpenAI_and_LLMs",
+      "file": "Generate Text-to-Speech Using Elevenlabs via API.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 6,
+      "notes": "-"
+    },
+    {
+      "name": "Generating Image Embeddings via Textual Summarisation",
+      "category": "OpenAI_and_LLMs",
+      "file": "Generating Image Embeddings via Textual Summarisation.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 22,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "HR-focused automation pipeline with AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Automated HR Workflow for CV Analysis and Candidate Evaluation.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Google Drive",
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Image Generation API",
+      "category": "OpenAI_and_LLMs",
+      "file": "Configure your own Image Creation API Using OpenAI DALLE-3.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "LangChain - Example - Code Node Example",
+      "category": "OpenAI_and_LLMs",
+      "file": "Custom LangChain agent written in JavaScript.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "LangChain - Example - Workflow Retriever",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI_ Ask questions about any data source (using the n8n workflow retriever).json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "lemlist __ GPT-3_ Supercharge your sales workflows",
+      "category": "OpenAI_and_LLMs",
+      "file": "lemlist __ GPT-3_ Supercharge your sales workflows.json",
+      "triggers": [
+        "Lemlist"
+      ],
+      "integrations": [
+        "HTTP",
+        "HubSpot",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 12,
+      "notes": "-"
+    },
+    {
+      "name": "Load Prompts from Github Repo and auto populate n8n expressions",
+      "category": "OpenAI_and_LLMs",
+      "file": "Fetch Dynamic Prompts from GitHub and Auto-Populate n8n Expressions in Prompt.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "modelo do chatbot",
+      "category": "OpenAI_and_LLMs",
+      "file": "Chat Assistant (OpenAI assistant) with Postgres Memory And API Calling Capabalities.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "MySQL",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Narrating over a Video using Multimodal AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Narrating over a Video using Multimodal AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 21,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "OpenAI Assistant with custom n8n tools",
+      "category": "OpenAI_and_LLMs",
+      "file": "OpenAI assistant with custom tools.json",
+      "triggers": [
+        "Manual Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "OpenAI Assistant workflow: uploa file, create an Assistant, chat with it!",
+      "category": "OpenAI_and_LLMs",
+      "file": "OpenAI Assistant workflow_ upload file, create an Assistant, chat with it!.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "OpenAI Personal Shopper with RAG and WooCommerce",
+      "category": "OpenAI_and_LLMs",
+      "file": "Personal Shopper Chatbot for WooCommerce with RAG using Google Drive and openAI.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 25,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "OpenAI-model-examples",
+      "category": "OpenAI_and_LLMs",
+      "file": "OpenAI examples_ ChatGPT, DALLE-2, Whisper-1 – 5-in-1.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 27,
+      "notes": "Complex"
+    },
+    {
+      "name": "Organise Your Local File Directories With AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Organise Your Local File Directories With AI.json",
+      "triggers": [
+        "Local File"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Podcast Digest",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI_ Summarize podcast episode and enhance using Wikipedia.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Prompt-based Object Detection with Gemini 2.0",
+      "category": "OpenAI_and_LLMs",
+      "file": "Prompt-based Object Detection with Gemini 2.0.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP"
+      ],
+      "node_count": 14,
+      "notes": "-"
+    },
+    {
+      "name": "Proxmox AI Agent with n8n and Generative AI Integration",
+      "category": "OpenAI_and_LLMs",
+      "file": "Proxmox AI Agent with n8n and Generative AI Integration.json",
+      "triggers": [
+        "Chat",
+        "Gmail",
+        "Telegram",
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "Telegram",
+        "Webhook"
+      ],
+      "node_count": 35,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Query n8n Credentials with AI SQL Agent",
+      "category": "OpenAI_and_LLMs",
+      "file": "Query n8n Credentials with AI SQL Agent.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "RAG Workflow For Stock Earnings Report Analysis",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Powered RAG Workflow For Stock Earnings Report Analysis.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Docs",
+        "Google Drive",
+        "Google Sheets",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Social Media AI Agent - Telegram",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI-Powered Social Media Amplifier.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "HTTP",
+        "LinkedIn",
+        "OpenAI",
+        "Telegram",
+        "Twitter"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Stock Q&A Workflow",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Crew to Automate Fundamental Stock Analysis - Q&A Workflow.json",
+      "triggers": [
+        "Manual",
+        "Manual Chat",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Summarize YouTube Videos from Transcript",
+      "category": "OpenAI_and_LLMs",
+      "file": "Summarize YouTube Videos from Transcript.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Testing Mulitple Local LLM with LM Studio",
+      "category": "OpenAI_and_LLMs",
+      "file": "🚀 Local Multi-LLM Testing & Performance Tracker.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 21,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Text to Speech (OpenAI)",
+      "category": "OpenAI_and_LLMs",
+      "file": "Convert text to speech with OpenAI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 8,
+      "notes": "-"
+    },
+    {
+      "name": "Transform Image to Lego Style Using Line and Dall-E",
+      "category": "OpenAI_and_LLMs",
+      "file": "Transform Image to Lego Style Using Line and Dall-E.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Translate audio using AI",
+      "category": "OpenAI_and_LLMs",
+      "file": "Translate audio using AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Use any LLM-Model via OpenRouter",
+      "category": "OpenAI_and_LLMs",
+      "file": "Use OpenRouter in n8n versions _1.78.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Voice RAG Chatbot with ElevenLabs and OpenAI",
+      "category": "OpenAI_and_LLMs",
+      "file": "AI Voice Chatbot with ElevenLabs & OpenAI for Customer Service and Restaurants.json",
+      "triggers": [
+        "Manual",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "⚡AI-Powered YouTube Video Summarization & Analysis",
+      "category": "OpenAI_and_LLMs",
+      "file": "⚡AI-Powered YouTube Video Summarization & Analysis.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI",
+        "Telegram",
+        "Webhook"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "🐋DeepSeek V3 Chat & R1 Reasoning Quick Start",
+      "category": "OpenAI_and_LLMs",
+      "file": "🐋DeepSeek V3 Chat & R1 Reasoning Quick Start.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "🔥📈🤖 AI Agent for n8n Creators Leaderboard - Find Popular Workflows",
+      "category": "OpenAI_and_LLMs",
+      "file": "🔥📈🤖 AI Agent for n8n Creators Leaderboard - Find Popular Workflows.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 43,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "🗨️Ollama Chat",
+      "category": "OpenAI_and_LLMs",
+      "file": "🔐🦙🤖 Private & Local Ollama Self-Hosted AI Assistant.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "🤖🧑‍💻 AI Agent for Top n8n Creators Leaderboard Reporting",
+      "category": "OpenAI_and_LLMs",
+      "file": "🤖🧑_💻 AI Agent for Top n8n Creators Leaderboard Reporting.json",
+      "triggers": [
+        "Schedule",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 49,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Analyze feedback using AWS Comprehend and send it to a Mattermost channel",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Analyze feedback using AWS Comprehend and send it to a Mattermost channel.json",
+      "triggers": [
+        "Typeform"
+      ],
+      "integrations": [],
+      "node_count": 5,
+      "notes": "-"
+    },
+    {
+      "name": "Analyze Screenshots with AI",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Automate Screenshots with URLbox & Analyze them with AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Analyze the sentiment of feedback and send a message on Mattermost",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Analyze feedback and send a message on Mattermost.json",
+      "triggers": [
+        "Typeform"
+      ],
+      "integrations": [],
+      "node_count": 5,
+      "notes": "-"
+    },
+    {
+      "name": "API Schema Extractor",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "API Schema Extractor.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "Google Sheets",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 88,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Automate Pinterest Analysis & AI-Powered Content Suggestions With Pinterest API",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Automate Pinterest Analysis & AI-Powered Content Suggestions With Pinterest API.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Automate SIEM Alert Enrichment with MITRE ATT&CK, Qdrant & Zendesk in n8n",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Automate SIEM Alert Enrichment with MITRE ATT&CK, Qdrant & Zendesk in n8n.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Automate testimonials in Strapi with n8n",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Automate testimonials in Strapi with n8n.json",
+      "triggers": [
+        "Interval",
+        "Webhook"
+      ],
+      "integrations": [
+        "Twitter",
+        "Webhook"
+      ],
+      "node_count": 14,
+      "notes": "-"
+    },
+    {
+      "name": "Bitrix24 Chatbot Application Workflow example with Webhook Integration",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Bitrix24 Chatbot Application Workflow example with Webhook Integration.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 13,
+      "notes": "-"
+    },
+    {
+      "name": "ChatGPT Automatic Code Review in Gitlab MR",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "ChatGPT Automatic Code Review in Gitlab MR.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Classify new bugs in Linear with OpenAI_s GPT-4 and move them to the right team",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Classify new bugs in Linear with OpenAI_s GPT-4 and move them to the right team.json",
+      "triggers": [
+        "Linear"
+      ],
+      "integrations": [
+        "HTTP",
+        "Linear",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Create, update, and get a profile in Humantic AI",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Create, update, and get a profile in Humantic AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 5,
+      "notes": "-"
+    },
+    {
+      "name": "Enhance Customer Chat by Buffering Messages with Twilio and Redis",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Enhance Customer Chat by Buffering Messages with Twilio and Redis.json",
+      "triggers": [
+        "Twilio"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Redis"
+      ],
+      "node_count": 18,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "get_a_web_page",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Using External Workflows as Tools in n8n.json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 4,
+      "notes": "-"
+    },
+    {
+      "name": "Hacker News Throwback Machine - See What Was Hot on This Day, Every Year!",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Hacker News Throwback Machine - See What Was Hot on This Day, Every Year!.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "Telegram"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Handling Appointment Leads and Follow-up With Twilio, Cal.com and AI",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Handling Appointment Leads and Follow-up With Twilio, Cal.com and AI.json",
+      "triggers": [
+        "Schedule",
+        "Twilio"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 36,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Integrating AI with Open-Meteo API for Enhanced Weather Forecasting",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Integrating AI with Open-Meteo API for Enhanced Weather Forecasting.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Introduction to the HTTP Tool",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Introduction to the HTTP Tool.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "KB Tool - Confluence Knowledge Base",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "KB Tool - Confluence Knowledge Base.json",
+      "triggers": [
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 7,
+      "notes": "-"
+    },
+    {
+      "name": "LINE Assistant with Google Calendar and Gmail Integration",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "LINE Assistant with Google Calendar and Gmail Integration.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Calendar",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Monthly Spotify Track Archiving and Playlist Classification",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Monthly Spotify Track Archiving and Playlist Classification.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 37,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Obsidian Notes Read Aloud: Available as a Podcast Feed",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Obsidian Notes Read Aloud using AI_ Available as a Podcast Feed.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Printify Automation - Update Title and Description - AlexK1919",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Optimize & Update Printify Title and Description Workflow.json",
+      "triggers": [
+        "Google Sheets",
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Qualify replies from Pipedrive persons with AI",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Qualify replies from Pipedrive persons with AI.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Code",
+        "Gmail",
+        "OpenAI",
+        "Pipedrive"
+      ],
+      "node_count": 11,
+      "notes": "-"
+    },
+    {
+      "name": "Siri AI Agent_ Apple Shortcuts powered voice template",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Siri AI Agent_ Apple Shortcuts powered voice template.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 7,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Text automations using Apple Shortcuts",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Text automations using Apple Shortcuts.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Text automations using Apple Shortcuts (1)",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Text automations using Apple Shortcuts (1).json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Webhook"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Use AI to organize your Todoist Inbox",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Use AI to organize your Todoist Inbox.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "OpenAI"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "UTM Link Creator & QR Code Generator with Scheduled Google Analytics Reports.json",
+      "triggers": [
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Gmail",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Visualize your SQL Agent queries with OpenAI and Quickchart.io",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Visualize your SQL Agent queries with OpenAI and Quickchart.io.json",
+      "triggers": [
+        "Chat",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Zoom AI Meeting Assistant",
+      "category": "Other_Integrations_and_Use_Cases",
+      "file": "Zoom AI Meeting Assistant creates mail summary, ClickUp tasks and follow-up call.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Ask questions about a PDF using AI",
+      "category": "PDF_and_Document_Processing",
+      "file": "Ask questions about a PDF using AI.json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Breakdown Documents into Study Notes using Templating MistralAI and Qdrant",
+      "category": "PDF_and_Document_Processing",
+      "file": "Breakdown Documents into Study Notes using Templating MistralAI and Qdrant.json",
+      "triggers": [
+        "Local File"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 42,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Chat with PDF docs using AI (quoting sources)",
+      "category": "PDF_and_Document_Processing",
+      "file": "Chat with PDF docs using AI (quoting sources).json",
+      "triggers": [
+        "Chat",
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 22,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Convert URL HTML to Markdown Format and Get Page Links",
+      "category": "PDF_and_Document_Processing",
+      "file": "Convert URL HTML to Markdown Format and Get Page Links.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 17,
+      "notes": "-"
+    },
+    {
+      "name": "CV Resume PDF Parsing with Multimodal Vision AI",
+      "category": "PDF_and_Document_Processing",
+      "file": "CV Resume PDF Parsing with Multimodal Vision AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "ETL pipeline",
+      "category": "PDF_and_Document_Processing",
+      "file": "ETL pipeline for text processing.json",
+      "triggers": [
+        "Cron"
+      ],
+      "integrations": [
+        "MongoDB",
+        "PostgreSQL",
+        "Slack",
+        "Twitter"
+      ],
+      "node_count": 9,
+      "notes": "-"
+    },
+    {
+      "name": "Extract and process information directly from PDF using Claude and Gemini",
+      "category": "PDF_and_Document_Processing",
+      "file": "Extract and process information directly from PDF using Claude and Gemini.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP"
+      ],
+      "node_count": 11,
+      "notes": "-"
+    },
+    {
+      "name": "Extract data from resume and create PDF with Gotenberg",
+      "category": "PDF_and_Document_Processing",
+      "file": "Extract data from resume and create PDF with Gotenberg.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 43,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Extract text from PDF and image using Vertex AI (Gemini) into CSV",
+      "category": "PDF_and_Document_Processing",
+      "file": "Extract text from PDF and image using Vertex AI (Gemini) into CSV.json",
+      "triggers": [
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 16,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Image to license plate number",
+      "category": "PDF_and_Document_Processing",
+      "file": "Extract license plate number from image uploaded via an n8n form.json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "LangChain"
+      ],
+      "node_count": 5,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Invoice data extraction with LlamaParse and OpenAI",
+      "category": "PDF_and_Document_Processing",
+      "file": "Invoice data extraction with LlamaParse and OpenAI.json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Invoice data extraction with LlamaParse and OpenAI (1)",
+      "category": "PDF_and_Document_Processing",
+      "file": "Invoice data extraction with LlamaParse and OpenAI (1).json",
+      "triggers": [
+        "Gmail"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI"
+      ],
+      "node_count": 26,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Manipulate PDF with Adobe developer API",
+      "category": "PDF_and_Document_Processing",
+      "file": "Manipulate PDF with Adobe developer API.json",
+      "triggers": [
+        "Manual",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "HTTP"
+      ],
+      "node_count": 20,
+      "notes": "-"
+    },
+    {
+      "name": "Parse PDF with LlamaParse and save to Airtable",
+      "category": "PDF_and_Document_Processing",
+      "file": "Parse PDF with LlamaParse and save to Airtable.json",
+      "triggers": [
+        "Google Drive",
+        "Webhook"
+      ],
+      "integrations": [
+        "Airtable",
+        "Code",
+        "Google Drive",
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 18,
+      "notes": "-"
+    },
+    {
+      "name": "Prepare CSV files with GPT-4",
+      "category": "PDF_and_Document_Processing",
+      "file": "Prepare CSV files with GPT-4Prepare CSV files with GPT-4.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "OpenAI"
+      ],
+      "node_count": 11,
+      "notes": "-"
+    },
+    {
+      "name": "Remove Personally Identifiable Information (PII) from CSV Files with OpenAI",
+      "category": "PDF_and_Document_Processing",
+      "file": "Remove Personally Identifiable Information (PII) from CSV Files with OpenAI.json",
+      "triggers": [
+        "Google Drive"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "OpenAI"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Transcribing Bank Statements To Markdown Using Gemini Vision AI",
+      "category": "PDF_and_Document_Processing",
+      "file": "Transcribing Bank Statements To Markdown Using Gemini Vision AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Code",
+        "Google Drive",
+        "HTTP",
+        "LangChain"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Whisper Transkription copy",
+      "category": "PDF_and_Document_Processing",
+      "file": "Transcribe Audio Files, Summarize with GPT-4, and Store in Notion.json",
+      "triggers": [
+        "Google Drive"
+      ],
+      "integrations": [
+        "Google Drive",
+        "Notion",
+        "OpenAI"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI-Powered Information Monitoring with OpenAI, Google Sheets, Jina AI and Slack",
+      "category": "Slack",
+      "file": "AI-Powered Information Monitoring with OpenAI, Google Sheets, Jina AI and Slack.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "Code",
+        "Google Sheets",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 31,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Creating a AI Slack Bot with Google Gemini",
+      "category": "Slack",
+      "file": "Creating a AI Slack Bot with Google Gemini.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "LangChain",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 10,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Customer Support Channel and Ticketing System with Slack and Linear",
+      "category": "Slack",
+      "file": "Customer Support Channel and Ticketing System with Slack and Linear.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "LangChain",
+        "Linear",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Enhance Security Operations with the Qualys Slack Shortcut Bot!",
+      "category": "Slack",
+      "file": "Enhance Security Operations with the Qualys Slack Shortcut Bot!.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex"
+    },
+    {
+      "name": "Enhance Security Operations with the Qualys Slack Shortcut Bot! (1)",
+      "category": "Slack",
+      "file": "Enhance Security Operations with the Qualys Slack Shortcut Bot! (1).json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex"
+    },
+    {
+      "name": "IT Ops AI SlackBot Workflow - Chat with your knowledge base",
+      "category": "Slack",
+      "file": "IT Ops AI SlackBot Workflow - Chat with your knowledge base.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "My workflow 6",
+      "category": "Slack",
+      "file": "Slack slash commands AI Chat Bot.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 11,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "piepdrive-test",
+      "category": "Slack",
+      "file": "Enrich Pipedrive_s Organization Data with OpenAI GPT-4o & Notify it in Slack.json",
+      "triggers": [
+        "Pipedrive"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "OpenAI",
+        "Pipedrive",
+        "Slack"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Sentiment Analysis Tracking on Support Issues with Linear and Slack",
+      "category": "Slack",
+      "file": "Sentiment Analysis Tracking on Support Issues with Linear and Slack.json",
+      "triggers": [
+        "Airtable",
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Sentiment Analysis Tracking on Support Issues with Linear and Slack (1)",
+      "category": "Slack",
+      "file": "Sentiment Analysis Tracking on Support Issues with Linear and Slack (1).json",
+      "triggers": [
+        "Airtable",
+        "Schedule"
+      ],
+      "integrations": [
+        "Airtable",
+        "LangChain",
+        "OpenAI",
+        "Slack"
+      ],
+      "node_count": 19,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Venafi Cloud Slack Cert Bot",
+      "category": "Slack",
+      "file": "Venafi Cloud Slack Cert Bot.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "Slack",
+        "Webhook"
+      ],
+      "node_count": 38,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Agentic Telegram AI bot with LangChain nodes and new tools",
+      "category": "Telegram",
+      "file": "Agentic Telegram AI bot with with LangChain nodes and new tools.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI-Powered Children_s Arabic Storytelling on Telegram",
+      "category": "Telegram",
+      "file": "AI-Powered Children_s Arabic Storytelling on Telegram.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "AI-Powered Children_s English Storytelling on Telegram with OpenAI",
+      "category": "Telegram",
+      "file": "AI-Powered Children_s English Storytelling on Telegram with OpenAI.json",
+      "triggers": [
+        "Schedule"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Angie, Personal AI Assistant with Telegram Voice and Text",
+      "category": "Telegram",
+      "file": "Angie, Personal AI Assistant with Telegram Voice and Text.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Calendar",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Automated AI image analysis and response via Telegram",
+      "category": "Telegram",
+      "file": "Automated AI image analysis and response via Telegram.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 8,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Chat with OpenAIs GPT via a simple Telegram Bot",
+      "category": "Telegram",
+      "file": "Chat with OpenAIs GPT via a simple Telegram Bot.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 4,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Detect toxic language in Telegram messages",
+      "category": "Telegram",
+      "file": "Detect toxic language in Telegram messages.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "Telegram"
+      ],
+      "node_count": 5,
+      "notes": "-"
+    },
+    {
+      "name": "Image Creation with OpenAI and Telegram",
+      "category": "Telegram",
+      "file": "Image Creation with OpenAI and Telegram.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "NeurochainAI Basic API Integration",
+      "category": "Telegram",
+      "file": "Telegram AI Bot_ NeurochainAI Text & Image - NeurochainAI Basic API Integration.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "Telegram"
+      ],
+      "node_count": 29,
+      "notes": "Complex"
+    },
+    {
+      "name": "Play with Spotify from Telegram",
+      "category": "Telegram",
+      "file": "Telegram to Spotify with OpenAI.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 14,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Send a random recipe once a day to Telegram",
+      "category": "Telegram",
+      "file": "Send a random recipe once a day to Telegram.json",
+      "triggers": [
+        "Cron",
+        "Telegram"
+      ],
+      "integrations": [
+        "Airtable",
+        "HTTP",
+        "Telegram"
+      ],
+      "node_count": 15,
+      "notes": "-"
+    },
+    {
+      "name": "Telegram AI Langchain bot",
+      "category": "Telegram",
+      "file": "Telegram AI bot with LangChain nodes.json",
+      "triggers": [
+        "Sub-workflow",
+        "Telegram"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 12,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Telegram AI multi-format chatbot",
+      "category": "Telegram",
+      "file": "Telegram AI bot assistant_ ready-made template for voice & text messages.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 15,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Telegram AI-bot",
+      "category": "Telegram",
+      "file": "Telegram AI Chatbot.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 16,
+      "notes": "-"
+    },
+    {
+      "name": "Telegram Bot with Supabase memory and OpenAI assistant integration",
+      "category": "Telegram",
+      "file": "Telegram Bot with Supabase memory and OpenAI assistant integration.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "HTTP",
+        "Supabase",
+        "Telegram"
+      ],
+      "node_count": 17,
+      "notes": "-"
+    },
+    {
+      "name": "Telegram RAG pdf",
+      "category": "Telegram",
+      "file": "Telegram chat with PDF.json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "Code",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 20,
+      "notes": "AI Agent, RAG"
+    },
+    {
+      "name": "Translate Telegram audio messages with AI (55 supported languages) v1",
+      "category": "Telegram",
+      "file": "Translate Telegram audio messages with AI (55 supported languages).json",
+      "triggers": [
+        "Telegram"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 13,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "🐋🤖 DeepSeek AI Agent + Telegram + LONG TERM Memory 🧠",
+      "category": "Telegram",
+      "file": "🐋🤖 DeepSeek AI Agent + Telegram + LONG TERM Memory 🧠.json",
+      "triggers": [
+        "Chat",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Docs",
+        "LangChain",
+        "OpenAI",
+        "Telegram",
+        "Webhook"
+      ],
+      "node_count": 23,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "🤖 Telegram Messaging Agent for Text/Audio/Images",
+      "category": "Telegram",
+      "file": "🤖 Telegram Messaging Agent for Text_Audio_Images.json",
+      "triggers": [
+        "Webhook"
+      ],
+      "integrations": [
+        "HTTP",
+        "OpenAI",
+        "Telegram",
+        "Webhook"
+      ],
+      "node_count": 39,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "🤖🧠 AI Agent Chatbot + LONG TERM Memory + Note Storage + Telegram",
+      "category": "Telegram",
+      "file": "🤖🧠 AI Agent Chatbot + LONG TERM Memory + Note Storage + Telegram.json",
+      "triggers": [
+        "Chat"
+      ],
+      "integrations": [
+        "Google Docs",
+        "LangChain",
+        "OpenAI",
+        "Telegram"
+      ],
+      "node_count": 21,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Automate Sales Meeting Prep with AI & APIFY Sent To WhatsApp",
+      "category": "WhatsApp",
+      "file": "Automate Sales Meeting Prep with AI & APIFY Sent To WhatsApp.json",
+      "triggers": [
+        "Schedule",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Gmail",
+        "Google Calendar",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WhatsApp"
+      ],
+      "node_count": 61,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Building Your First WhatsApp Chatbot",
+      "category": "WhatsApp",
+      "file": "Building Your First WhatsApp Chatbot.json",
+      "triggers": [
+        "Manual",
+        "WhatsApp"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WhatsApp"
+      ],
+      "node_count": 28,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Building Your First WhatsApp Chatbot (1)",
+      "category": "WhatsApp",
+      "file": "Building Your First WhatsApp Chatbot (1).json",
+      "triggers": [
+        "Manual",
+        "WhatsApp"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WhatsApp"
+      ],
+      "node_count": 28,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Business WhatsApp AI RAG Chatbot",
+      "category": "WhatsApp",
+      "file": "Complete business WhatsApp AI-Powered RAG Chatbot using OpenAI.json",
+      "triggers": [
+        "Manual",
+        "Webhook"
+      ],
+      "integrations": [
+        "Google Drive",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook",
+        "WhatsApp"
+      ],
+      "node_count": 24,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Respond to WhatsApp Messages with AI Like a Pro!",
+      "category": "WhatsApp",
+      "file": "Respond to WhatsApp Messages with AI Like a Pro!.json",
+      "triggers": [
+        "WhatsApp"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "WhatsApp"
+      ],
+      "node_count": 35,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Auto categorize wordpress template",
+      "category": "WordPress",
+      "file": "Auto-Categorize blog posts in wordpress using A.I..json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "LangChain",
+        "OpenAI",
+        "WordPress"
+      ],
+      "node_count": 9,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "Auto-Tag Blog Posts in WordPress with AI",
+      "category": "WordPress",
+      "file": "Auto-Tag Blog Posts in WordPress with AI.json",
+      "triggers": [
+        "RSS",
+        "Sub-workflow"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WordPress"
+      ],
+      "node_count": 32,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Automate Blog Creation in Brand Voice with AI",
+      "category": "WordPress",
+      "file": "Automate Blog Creation in Brand Voice with AI.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "WordPress"
+      ],
+      "node_count": 27,
+      "notes": "Complex, AI Agent"
+    },
+    {
+      "name": "Automate Content Generator for WordPress with DeepSeek R1",
+      "category": "WordPress",
+      "file": "Automate Content Generator for WordPress with DeepSeek R1.json",
+      "triggers": [
+        "Manual"
+      ],
+      "integrations": [
+        "Google Sheets",
+        "HTTP",
+        "OpenAI",
+        "WordPress"
+      ],
+      "node_count": 17,
+      "notes": "AI Agent"
+    },
+    {
+      "name": "RAG & GenAI App With WordPress Content",
+      "category": "WordPress",
+      "file": "WordPress - AI Chatbot to enhance user experience - with Supabase and OpenAI.json",
+      "triggers": [
+        "Chat",
+        "Manual",
+        "Schedule"
+      ],
+      "integrations": [
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "PostgreSQL",
+        "Supabase",
+        "Webhook",
+        "WordPress"
+      ],
+      "node_count": 53,
+      "notes": "Complex, AI Agent, RAG"
+    },
+    {
+      "name": "Write a WordPress post with AI (starting from a few keywords)",
+      "category": "WordPress",
+      "file": "Write a WordPress post with AI (starting from a few keywords).json",
+      "triggers": [
+        "Form"
+      ],
+      "integrations": [
+        "Code",
+        "HTTP",
+        "LangChain",
+        "OpenAI",
+        "Webhook",
+        "WordPress"
+      ],
+      "node_count": 37,
+      "notes": "Complex, AI Agent"
+    }
+  ]
+}
